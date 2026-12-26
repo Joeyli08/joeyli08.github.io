@@ -6,9 +6,6 @@
       <stop offset="1" stop-color="#0a60f4"/>
     </linearGradient>
   </defs>
-  <rect width="64" height="64" rx="19" fill="url(#jTile)"/>
-  <g fill="none" stroke="#ffffff" stroke-width="6.2" stroke-linejoin="round">
-    <path d="M 42.2 18.7 V 31.7" stroke-linecap="butt"/>
-    <path d="M 42.2 31.7 C 42.2 38.5 37.7 42.2 31.2 42.2 C 26.7 42.2 23.2 40.1 21.7 36.5" stroke-linecap="round"/>
-  </g>
+  <rect width="64" height="64" rx="18.8" fill="url(#jTile)"/>
+  <text x="32" y="32" text-anchor="middle" dominant-baseline="central" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif" font-size="32" font-weight="800">J</text>
 </svg>
