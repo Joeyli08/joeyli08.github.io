@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="jTile" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#23b2ff"/>
+      <stop offset="0.45" stop-color="#0e86fe"/>
+      <stop offset="1" stop-color="#0a60f4"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="19" fill="url(#jTile)"/>
+  <g fill="none" stroke="#ffffff" stroke-width="6.2" stroke-linejoin="round">
+    <path d="M 42.2 18.7 V 31.7" stroke-linecap="butt"/>
+    <path d="M 42.2 31.7 C 42.2 38.5 37.7 42.2 31.2 42.2 C 26.7 42.2 23.2 40.1 21.7 36.5" stroke-linecap="round"/>
+  </g>
+</svg>
