@@ -18,7 +18,7 @@
 
 | 路径 | 说明 |
 | --- | --- |
-| `index.html` | 访问根地址时的入口，自动跳转到 `/GetDone/` |
+| `index.html` | 个人主页，介绍自己并列出发布的项目（目前为 GetDone） |
 | `GetDone/` | GetDone 的官网、教程与在线体验页（构建产物，随 GetDone 仓库发布） |
 
 ## 发布方式
